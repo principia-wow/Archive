@@ -4,7 +4,7 @@ tags:
   - no-graph
 ---
 
-I have always enjoyed quite many aspects of the game, like discovering secret locations (got banned for making it to GM Island), the community, raiding, lore, roleplaying, but mostly theorycrafting. 
+I have always enjoyed quite many aspects of the game, like discovering secret locations (got banned for making it to GM Island), the community, raiding, lore, roleplaying, music, but mostly theorycrafting. 
 
 I tend to question things presented as meta with no data to back it up, I have noticed each server has different metas sometimes and when you check the sources, they just present some formulas, black-box simulators and rules without derivations. This sparks my curiosity. Hence I made this hobby archive to share my findings. 10+ years ago on TBC private servers was an interesting time. There were very few resources to follow, rarely you could still find archived EJ's threads, but generally the information presented online was of low quality. This forced pretty much everyone in higher tiers to do their own testing, research and be very skeptical to anything presented as meta with no data to back it up. But even then the theorycrafting was kind of a mess, I did several mistakes myself.
 
